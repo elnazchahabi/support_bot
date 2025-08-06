@@ -10,3 +10,9 @@ Built using `python-telegram-bot`.
 - FAQ command
 - Quick replies for admin
 - Categorized ticketing system
+
+
+
+```bash
+pip install -r requirements.txt
+python main.py
